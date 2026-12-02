@@ -72,5 +72,6 @@ This fork contains tools and research notes for inspecting and decrypting Netgea
 - Use only firmware and devices you own or are authorized to analyze. Never commit private device data, credentials, signing keys, or extracted secrets; redact sensitive material from logs and examples.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `0xBAADF0OD/netgear_mr6400`.
 
 Review the true parent/source of the firmware tooling and authoritative firmware format/decryption documentation. Verify model, hardware revision, firmware version, source and SHA-256 before accepting support.
